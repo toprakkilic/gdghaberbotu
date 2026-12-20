@@ -18,6 +18,7 @@ yarn-error.log*
 pnpm-debug.log*
 
 # SQLite veritabani ve WAL/SHM dosyalari (data/sources.json takip edilir)
+storage/
 *.sqlite
 *.sqlite3
 *.sqlite-shm

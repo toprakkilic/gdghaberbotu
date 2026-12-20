@@ -1,0 +1,15 @@
+{
+  "schedule": "0 9 * * *",
+  "morningStart": "09:00",
+  "timezone": "Europe/Istanbul",
+  "slowNoticeMs": 45000,
+  "hardTimeoutMs": 180000,
+  "catchUpUntil": "12:00",
+  "retryDelayMs": 120000,
+  "manualCooldownMs": 30000,
+  "dailyManualLimit": 15,
+  "channels": {
+    "telegram": { "enabled": true },
+    "email": { "enabled": false, "to": [], "from": "" }
+  }
+}
